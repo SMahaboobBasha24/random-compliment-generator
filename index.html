@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Random Compliment Generator</title>
+
+<style>
+body{
+font-family:Arial;
+background:#1e293b;
+color:white;
+text-align:center;
+margin-top:120px;
+}
+
+button{
+padding:12px 24px;
+border:none;
+background:#f59e0b;
+color:white;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+#compliment{
+margin-top:40px;
+font-size:26px;
+font-weight:bold;
+max-width:600px;
+margin-left:auto;
+margin-right:auto;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>✨ Random Compliment Generator</h1>
+
+<p>Click the button and receive a compliment!</p>
+
+<button onclick="generate()">Make Me Smile</button>
+
+<div id="compliment"></div>
+
+<script>
+
+function generate(){
+
+const compliments = [
+
+"You're doing better than you think 🌟",
+
+"Your consistency will pay off 🔥",
+
+"You have great problem-solving skills 💡",
+
+"You are building an amazing future 🚀",
+
+"Your curiosity makes you smarter every day 🧠",
+
+"You bring positive energy wherever you go ☀️",
+
+"Your effort will turn into success soon 🎯",
+
+"You are more capable than you realize 💪"
+
+];
+
+const random = Math.floor(Math.random()*compliments.length);
+
+document.getElementById("compliment").innerText = compliments[random];
+
+}
+
+</script>
+
+</body>
+</html>
